@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beans - ESPRESSO</title>
+  
+  <!-- Fonts & Libraries -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animation.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav>
+    <div class="logo">Beans</div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#story">About</a></li>
+      <li><a href="#story">Shop</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+    <div class="auth-links">
+      <a href="#" class="login">Login</a>
+      <a href="#" class="signup">Sign</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>ESPRESSO</h1>
+      <p>Freshly roasted coffee to start your day right.</p>
+      <button class="shop-btn">Shop Now</button>
+    </div>
+  </section>
+
+  <!-- Scrollytelling Section -->
+  <section class="story-section" id="story">
+    <div class="beans-bg-layer"></div>
+
+    <div class="story-container">
+      
+      <!-- Left Machine Visual (CLICKABLE MENU TRIGGER) -->
+      <div class="visual-col">
+        <div class="machine-wrapper" id="machine" title="Click to view Coffee Menu!">
+          <div class="click-badge">Click Cup for Menu ☕</div>
+          <div class="hopper"></div>
+          <div class="machine-body">
+            <div class="spout"></div>
+            <div class="stream" id="stream"></div>
+            <div class="glass-cup">
+              <div class="coffee-fill" id="fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side Story Content -->
+      <div class="text-col">
+        <div class="story-card" id="card1">
+          <h2>The Art of the Brew</h2>
+          <p>From the moment the finest coffee beans tumble gently into the grinder, a beautiful story begins. Each bean carries the essence of its origin, nurtured under the sun and carefully harvested at the peak of ripeness. As the beans make their way into the espresso machine, you can almost feel their transformation — a rich aroma fills the air as heat and pressure work in harmony.</p>
+        </div>
+
+        <div class="story-card" id="card2">
+          <h2>Precision Extraction</h2>
+          <p>With precision and care, the machine extracts the heart of every bean, compressing its character into a concentrated flow of liquid gold. Slowly, the espresso stream begins to pour smooth and uninterrupted, releasing a swirl of hot steam that dances in the air.</p>
+        </div>
+
+        <div class="story-card" id="card3">
+          <h2>Bold & Velvety</h2>
+          <p>What starts as humble beans becomes an elegant cup of espresso — bold, velvety, and crafted to awaken your senses with every single sip.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Coffee Menu Modal Overlay -->
+  <div class="menu-modal" id="coffeeMenuModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeMenuBtn">&times;</button>
+      <span class="modal-subtitle">FRESHLY BREWED DAILY</span>
+      <h2>Our Special Coffee Menu</h2>
+      
+      <div class="menu-list">
+        <div class="menu-item">
+          <div class="item-info">
+            <h3>Classic Espresso</h3>
+            <p>Single shot of rich concentrated dark roast.</p>
+          </div>
+          <span class="price">$4.50</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <h3>Velvet Cappuccino</h3>
+            <p>Espresso topped with steamed milk and thick foam layer.</p>
+          </div>
+          <span class="price">$5.80</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <h3>Vanilla Latte</h3>
+            <p>Espresso with Madagascar vanilla and creamy milk.</p>
+          </div>
+          <span class="price">$6.20</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="item-info">
+            <h3>Caffè Americano</h3>
+            <p>Rich espresso diluted with hot water for smooth sip.</p>
+          </div>
+          <span class="price">$4.80</span>
+        </div>
+      </div>
+      
+      <button class="order-now-btn">Order Online</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p class="credits">This website is created by <strong>VB Nova</strong></p>
+    <p class="disclaimer">Note: Created exclusively for portfolio presentation purposes.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

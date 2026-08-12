@@ -1,0 +1,21 @@
+.shop-btn, .order-now-btn {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.shop-btn:hover, .order-now-btn:hover {
+  background-color: #a6582e;
+  transform: scale(1.03);
+}
+
+.machine-wrapper {
+  transition: transform 0.3s ease;
+}
+
+.machine-wrapper:hover {
+  transform: scale(1.04);
+}
+
+.machine-wrapper:hover .machine-body {
+  border-color: #8c4a27;
+  box-shadow: 0 0 30px rgba(140, 74, 39, 0.4);
+}
